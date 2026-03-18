@@ -1,20 +1,17 @@
 import { useState, useEffect } from 'react';
 import { gsap } from 'gsap';
-import { 
-  Home, 
-  Briefcase, 
-  Sparkles, 
-  MessageSquare, 
+import {
+  Home,
+  Briefcase,
+  Sparkles,
+  MessageSquare,
   ExternalLink,
   Layers,
-  Bot,
   Users,
   Mail,
   User,
   Send,
   ChevronRight,
-  Gamepad2,
-  Cloud,
   Server,
   CodeXml,
   Database
